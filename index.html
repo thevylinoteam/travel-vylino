@@ -1023,7 +1023,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       </dl>
       <figure class="m-window ct__photo" data-8b-motion="window"><img src="https://images.unsplash.com/photo-1708110874093-eae1241d1b74?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8dmludGFnZSUyMHRyYWluJTIwY29tcGFydG1lbnR8ZW58MXwwfHx8MTc5MTM2NTg3OHww&ixlib=rb-4.1.0&auto=format&fit=crop&w=550&q=60" alt="The open door of an old train carriage looking down its empty aisle" width="1600" height="1065" loading="lazy"></figure>
     </div>
-    <form data-8b-placeholder="form" class="m-surface ct__form" action="#" method="post">
+    <form data-8b-placeholder="form" class="m-surface ct__form" action="#" method="post" onsubmit="event.preventDefault();">
       <div class="m-surface__body">
         <h3 class="m-text-5">Enquiry</h3>
         <label class="m-field"><span class="m-text-3">Name</span><input name="name" type="text" autocomplete="name" required></label>
@@ -1033,7 +1033,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         <label class="m-field ct__wide"><span class="m-text-3">Travellers</span><input name="travellers" type="number" min="1" max="20" value="2"></label>
         <label class="m-field ct__wide"><span class="m-text-3">Anything we should know</span><textarea name="message" rows="4"></textarea></label>
         <div class="ct__send ct__wide">
-          <button class="m-btn-2" type="submit"><span class="m-btn__label" data-label="Send the enquiry">Send the enquiry</span></button>
+          <button class="m-btn-2" type="button" disabled><span class="m-btn__label" data-label="Demo only — no enquiry sent">Demo only — no enquiry sent</span></button>
           <p class="m-text ct__status" role="status" data-sent="Thank you. We will write back within one working day."></p>
         </div>
       </div>
@@ -1273,5 +1273,6 @@ if (live) document.fonts.ready.then(() => requestAnimationFrame(() => requestAni
 });
 })();
 </script>
+<aside id="vylino-demo-notice" aria-label="Portfolio demonstration" style="position:fixed;bottom:12px;left:12px;z-index:2147483000;max-width:calc(100% - 24px);box-sizing:border-box;padding:9px 13px;background:#17212b;color:#fff;border:1px solid #53616e;border-radius:8px;font:12px/1.5 system-ui,sans-serif;box-shadow:0 2px 12px #0004">VYLINO portfolio demo · No real transactions<br><a href="https://github.com/8bsite/travel-agency-website-template" style="color:#fff;text-decoration:underline" target="_blank" rel="noopener noreferrer">Original project: 8B — Binario Tre</a> · <a href="/LICENSE" style="color:#fff;text-decoration:underline">MIT license</a></aside>
 </body>
 </html>
